@@ -1,12 +1,13 @@
-//OOP learning
+//DSA learning
 package com.ak;
-class House{
-    int members;
-    static String name;
-}
-public class Main{
+class Main{
     public static void main(String[] args){
-        House.name="VS";
-        System.out.println(House.name);
+        Array numbers = new Array(8);
+        numbers.insert(3);
+        numbers.insert(5);
+        numbers.insert(10);
+        numbers.RemoveAt(1);
+        System.out.println(numbers.indexOf(5));
+        numbers.print();
     }
 }
